@@ -1,16 +1,20 @@
-## Hi there 👋
+# Taha Zolghadr · طاها ذوالقدر
 
-<!--
-**tahazolghadr89/tahazolghadr89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer** — building modern web applications, reliable databases and AI-focused experiences.
 
-Here are some ideas to get you started:
+**توسعه‌دهندهٔ فول‌استک** — ساخت وب‌اپلیکیشن‌های مدرن، پایگاه‌های دادهٔ مطمئن و تجربه‌های مبتنی بر هوش مصنوعی.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio · نمونه‌کارها
+
+- 🌐 **English:** [taha-zolghadr-portfolio.onrender.com/en](https://taha-zolghadr-portfolio.onrender.com/en)
+- 🌐 **فارسی:** [taha-zolghadr-portfolio.onrender.com/fa](https://taha-zolghadr-portfolio.onrender.com/fa)
+- 📄 **Resume:** [English](https://taha-zolghadr-portfolio.onrender.com/en/resume) · [فارسی](https://taha-zolghadr-portfolio.onrender.com/fa/resume)
+
+## Connect · ارتباط
+
+- GitHub: [@tahazolghadr89](https://github.com/tahazolghadr89)
+- Telegram: [@Tahazolghadrpour](https://t.me/Tahazolghadrpour)
+
+## Tech · فناوری‌ها
+
+`JavaScript` · `TypeScript` · `React` · `Next.js` · `Python` · `Node.js` · `PostgreSQL` · `Supabase` · `Git & GitHub`
